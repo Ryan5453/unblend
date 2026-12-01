@@ -110,6 +110,7 @@ Mobile browsers may kill a tab well before that. To keep the peak down, release 
 | `htdemucs` | drums, bass, other, vocals | HTDemucs | unlicensed |
 | `htdemucs_6s` | + guitar, piano | HTDemucs | unlicensed |
 | `bs_roformer_sw` | bass, drums, other, vocals, guitar, piano | BS-RoFormer | unlicensed |
+| `bs_roformer_anvuew` | vocals, other¹ | BS-RoFormer | GPL-3.0 |
 | `melband_roformer_kim` | vocals, other¹ | Mel-Band RoFormer | MIT |
 | `scnet_small` | drums, bass, other, vocals | SCNet Masked Small | unlicensed |
 | `scnet_xl_wide_v5` | drums, bass, other, vocals | SCNet XL IHF | unlicensed |

@@ -67,6 +67,11 @@ const MODEL_CHOICES: Record<ModelType, ModelChoice> = {
         description: 'HIGH-DETAIL MULTI-STEM SEPARATION',
         stems: 6,
     },
+    bs_roformer_anvuew: {
+        short: 'BS-ROFORMER ANVUEW',
+        description: 'VOCALS + FULL INSTRUMENTAL',
+        stems: 2,
+    },
     melband_roformer_kim: {
         short: 'MEL-BAND ROFORMER KIM',
         description: 'VOCALS + FULL INSTRUMENTAL',

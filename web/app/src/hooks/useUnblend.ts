@@ -63,6 +63,7 @@ const DEFAULT_SEGMENT_MS: Record<ModelType, number> = {
     htdemucs: 1_500,
     htdemucs_6s: 2_000,
     bs_roformer_sw: 20_000,
+    bs_roformer_anvuew: 12_000,
     melband_roformer_kim: 7_000,
     // Initial per-segment estimates from the controlled Safari/WebGPU/fp16
     // benchmark. Once the first segment completes, the progress estimator

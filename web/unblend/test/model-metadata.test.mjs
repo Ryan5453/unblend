@@ -80,6 +80,14 @@ const melband = {
     num_stems: '1',
     output_complement: 'true',
 };
+const anvuew = {
+    ...roformer,
+    sources: '["vocals", "other"]',
+    segment_samples: '960000',
+    num_stems: '1',
+    output_complement: 'true',
+    license: 'GPL-3.0',
+};
 
 test('reads metadata_props past a skipped graph field', () => {
     assert.deepEqual(readOnnxMetadata(model(roformer)), roformer);
@@ -94,6 +102,7 @@ test('published metadata passes', () => {
     checkModelMetadata(roformer, 'bs_roformer_sw', MODEL_CONFIGS.bs_roformer_sw);
     checkModelMetadata(htdemucs, 'htdemucs', MODEL_CONFIGS.htdemucs);
     checkModelMetadata(melband, 'melband_roformer_kim', MODEL_CONFIGS.melband_roformer_kim);
+    checkModelMetadata(anvuew, 'bs_roformer_anvuew', MODEL_CONFIGS.bs_roformer_anvuew);
 });
 
 test('a contradicting or incomplete export is rejected with every problem named', () => {

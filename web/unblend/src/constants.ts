@@ -13,6 +13,7 @@ export type ModelType =
     | 'htdemucs'
     | 'htdemucs_6s'
     | 'bs_roformer_sw'
+    | 'bs_roformer_anvuew'
     | 'melband_roformer_kim'
     | 'scnet_small'
     | 'scnet_xl_wide_v5';
@@ -104,6 +105,18 @@ export const MODEL_CONFIGS: Readonly<Record<ModelType, ModelConfig>> = {
         // set; attempting it ends in std::bad_alloc and can refresh Safari.
         webgpuRequired: true,
         license: 'unlicensed',
+    },
+    'bs_roformer_anvuew': {
+        family: 'roformer',
+        nfft: 2048,
+        hopLength: 512,
+        segmentSamples: 960000, // 21.77s; traced chunk length of the checkpoint
+        modelSources: ['vocals'],
+        sources: ['vocals', 'other'],
+        complement: { stem: 'vocals', name: 'other' },
+        normalizeInput: false,
+        hasTimeBranch: false,
+        license: 'GPL-3.0',
     },
     'melband_roformer_kim': {
         family: 'roformer',

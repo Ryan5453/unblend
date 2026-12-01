@@ -249,11 +249,14 @@ export function Benchmark() {
 
                 const stemSDR: StemSDR = {};
                 for (const stem of MUSDB_STEMS) {
-                    // Kim is a vocal-vs-instrumental model. Its `other` output
-                    // is mixture - vocals (drums + bass + MUSDB `other`), so
-                    // comparing it with MUSDB's `other.wav` is invalid (and
-                    // would drag the displayed mean below zero).
-                    if (model === 'melband_roformer_kim' && stem !== 'vocals') {
+                    // Kim and anvuew are vocal-vs-instrumental models. Their
+                    // `other` output is mixture - vocals (drums + bass + MUSDB
+                    // `other`), so comparing it with MUSDB's `other.wav` is
+                    // invalid (and would drag the displayed mean below zero).
+                    if (
+                        (model === 'melband_roformer_kim' || model === 'bs_roformer_anvuew') &&
+                        stem !== 'vocals'
+                    ) {
                         stemSDR[stem] = Number.NaN;
                         continue;
                     }
@@ -350,6 +353,7 @@ export function Benchmark() {
                                 <option value="htdemucs">htdemucs (4 stems)</option>
                                 <option value="htdemucs_6s">htdemucs_6s (6 stems, experimental)</option>
                                 <option value="bs_roformer_sw">bs_roformer_sw (6 stems, ~360MB fp16)</option>
+                                <option value="bs_roformer_anvuew">bs_roformer_anvuew (vocals, ~104MB fp16)</option>
                                 <option value="melband_roformer_kim">melband_roformer_kim (vocals, ~479MB fp16)</option>
                                 <optgroup label="SCNet — four stems">
                                     <option value="scnet_small">scnet_small (masked)</option>

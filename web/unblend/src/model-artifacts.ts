@@ -62,6 +62,18 @@ export const MODEL_ARTIFACTS: Readonly<
             sha256: '560ef7646b40c0ed4ae958caacba4fcdc17f08649f8fd56034e5895a7e26ecae',
         },
     },
+    bs_roformer_anvuew: {
+        fp32: {
+            url: 'https://huggingface.co/Ryan5453/unblend/resolve/cb52c19b7a9e03040296f220d1eae78115697e5a/bs_roformer_anvuew_fp32.onnx',
+            sizeBytes: 205912329,
+            sha256: 'a569f01fd4efb371680abeb3db064b7e07f88f418edcd7131c2ffbd6a9a2d1dd',
+        },
+        fp16: {
+            url: 'https://huggingface.co/Ryan5453/unblend/resolve/cb52c19b7a9e03040296f220d1eae78115697e5a/bs_roformer_anvuew_fp16.onnx',
+            sizeBytes: 103952539,
+            sha256: '71d3826eb75b1dc62cf2a45a33e017bb065e77e0607a38aabec9c77cf2488da3',
+        },
+    },
     melband_roformer_kim: {
         fp32: {
             url: 'https://huggingface.co/Ryan5453/unblend/resolve/30b749fd691312b1e4b3f8fe79df0b51cde836cd/melband_roformer_kim_fp32.onnx',
